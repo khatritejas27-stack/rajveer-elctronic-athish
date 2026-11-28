@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yukie ZX | Electric Scooter Specifications & Details - Yukie Motors</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="scooter-style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow" style="top: -120px; left: -120px;"></div>
+  <div class="ambient-glow" style="top: 40%; right: -160px;"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <!-- Navigation -->
+   <nav class="navbar navbar-expand-lg sticky-top py-3">
+    <div class="container">
+       <a class="navbar-brand" href="#">
+          <img src="logo.png" alt="logo" width="50" height="45" class="logo">
+        </a>
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="brand-glow">Yukie</span>
+        <sub><span class="brand-glow" style="font-size:small;">Autersied Delare Rajveer Electronic</span></sub>
+      </a>
+      
+      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <i class="bi bi-list fs-2 text-white"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/Tejas/Documents/yuki/yukie_motors.html.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="file:///C:/Users/Tejas/Documents/yuki/all%20scooter.html#calculator">All Scooters</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contect us.html">Contact</a></li>
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+
+  <!-- Product Hero & Gallery (#overview) -->
+  <section id="overview" class="py-5 position-relative">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <!-- Left: Product Image Gallery -->
+        <div class="col-lg-6">
+          <div class="gallery-stage">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge accent-badge px-3 py-2 rounded-pill">City &amp; Family Commuter</span>
+              <span class="small fw-semibold" id="selectedColorLabel" style="color: var(--text-muted);">Color: Crimson Red</span>
+            </div>
+
+            <!-- Main Scooter Image -->
+            <!-- Replace src values with your local Yukie ZX image paths (e.g., images/yukie-ZX-red.png) -->
+            <div class="main-image-box mb-3">
+              <img id="mainScooterImg" src="https://www.yukiemotors.com/wp-content/uploads/2026/05/ZX.jpg" alt="Yukie ZX Electric Scooter"
+                   onerror="this.style.display='none'; document.getElementById('imgFallback').classList.remove('d-none');">
+              <div id="imgFallback" class="text-center d-none">
+                <i class="bi bi-scooter" style="font-size: 6rem; color: var(--accent);"></i>
+                <div class="small mt-2" style="color: var(--text-muted);">Place your image at <code>images/yukie-ZX-front.png</code></div>
+              </div>
+            </div>
+
+            
+            <!-- Color Selector -->
+            <div class="d-flex align-items-center justify-content-between pt-2" style="border-top: 1px solid var(--border-dark);">
+              <span class="small fw-semibold" style="color: var(--text-muted);">Available Shades:</span>
+              <div class="d-flex gap-2">
+                <button type="button" class="color-swatch active" style="background: #f5f5f5;" onclick="selectColor('Pearl White', 'https://www.yukiemotors.com/wp-content/uploads/2026/05/ZX.jpg', this)" title="Pearl White"></button>
+                <button type="button" class="color-swatch" style="background: #fe0000;" onclick="selectColor('Crimson Red', 'https://www.yukiemotors.com/wp-content/uploads/2026/05/ZX-red-600x600.png', this)" title="Crimson Red"></button>
+                <button type="button" class="color-swatch" style="background: #1c1c1e;" onclick="selectColor('Matte Black', 'https://www.yukiemotors.com/wp-content/uploads/2026/05/Yukie-ZX-Black-600x600.jpg', this)" title="Matte Black"></button>
+                <button type="button" class="color-swatch" style="background: #1d4ed8;" onclick="selectColor('Metallic Blue', 'https://www.yukiemotors.com/wp-content/uploads/2026/05/ZX-green.png', this)" title="Metallic Blue"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Product Info & Key Highlights -->
+        <div class="col-lg-6">
+          <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-3 accent-badge">
+            <i class="bi bi-lightning-charge-fill"></i>
+            <span class="small fw-semibold">Yukie Motors Signature Series</span>
+          </div>
+
+          <h1 class="display-4 fw-bold mb-3">Yukie <span style="color: var(--accent);">ZX</span></h1>
+          <p class="lead mb-4" style="color: var(--text-muted);">
+            Designed for effortless everyday Indian commuting. The Yukie ZX pairs a wide ergonomic floorboard, plush dual-seating comfort, and a high-efficiency waterproof BLDC hub motor with ultra-low running costs.
+          </p>
+
+          <!-- 4 Key Spec Highlights -->
+          <div class="row g-3 mb-4">
+            <div class="col-6 col-sm-3">
+              <div class="spec-pill">
+                <div class="spec-label">Range / Charge</div>
+                <div class="spec-value" style="color: var(--accent);">80–90 km</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-3">
+              <div class="spec-pill">
+                <div class="spec-label">Charge Time</div>
+                <div class="spec-value">4–5.5 Hrs</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-3">
+              <div class="spec-pill">
+                <div class="spec-label">Load Capacity</div>
+                <div class="spec-value">180 kg</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-3">
+              <div class="spec-pill">
+                <div class="spec-label">Running Cost</div>
+                <div class="spec-value" style="color: var(--accent);">₹0.15/km</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Bullet Checklist -->
+          <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small" style="color: var(--text-muted);">
+            <li><i class="bi bi-check2-circle me-2" style="color: var(--accent);"></i> Digital LED Speedometer with Battery SOC &amp; Trip Meter</li>
+            <li><i class="bi bi-check2-circle me-2" style="color: var(--accent);"></i> Front Disc Brake + Rear Drum Brake with E-ABS Cut-off</li>
+            <li><i class="bi bi-check2-circle me-2" style="color: var(--accent);"></i> Keyless Remote Lock, Anti-Theft Alarm &amp; Reverse Gear Assist</li>
+          </ul>
+
+          <!-- Action Buttons -->
+          <div class="d-flex flex-wrap gap-3">
+            <a href="contect us.html" class="btn btn-accent">
+              <i class="bi bi-calendar-check me-1"></i> Book Test Ride / Get Price
+            </a>
+            <a href="#specifications" class="btn btn-outline-white">
+              <i class="bi bi-table me-1"></i> Full Spec Sheet
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Video Walkaround (#video-walkaround) -->
+  <section id="video-walkaround" class="py-5" style="border-top: 1px solid var(--border-dark); background: var(--panel-dark);">
+    <div class="container py-3">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-5">
+          <h6 class="text-uppercase fw-bold" style="color: var(--accent); letter-spacing: 2px;">360° Product Video</h6>
+          <h2 class="display-6 fw-bold mt-2 mb-3">See Yukie ZX In Action</h2>
+          <p style="color: var(--text-muted);" class="mb-4">
+            Take a closer look at the Yukie ZX's LED headlamp throw, digital instrument console, under-seat storage space, and smooth suspension performance on Indian city roads.
+          </p>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="video-card">
+            <div class="ratio ratio-16x9 video-frame">
+              <!-- Option A: YouTube Embed (Replace VIDEO_ID with your Yukie ZX video ID) -->
+              <iframe src="https://www.yukiemotors.com/wp-content/uploads/2026/04/Black-ZX.mp4"
+                      title="Yukie ZX Electric Scooter Walkaround"
+                      allow="accelerometer;clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowfullscreen></iframe>
+
+              <!-- Option B: Local MP4 Video (Uncomment below and remove iframe above if using a local file)
+              <video controls poster="" class="w-100 h-100">
+                <source src="videos/yukie-ZX.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+              </video>
+              -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Specifications Table (#specifications) -->
+  <section id="specifications" class="py-5" style="border-top: 1px solid var(--border-dark);">
+    <div class="container py-3">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+        <div>
+          <h6 class="text-uppercase fw-bold" style="color: var(--accent); letter-spacing: 2px;">Technical Datasheet</h6>
+          <h2 class="display-6 fw-bold mt-1 mb-0">Yukie ZX Specifications</h2>
+        </div>
+
+        <!-- Battery Variant Switcher -->
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="variant-btn active">60V Lithium-Ion</button>
+          </div>
+      </div>
+
+      <div class="spec-table-card">
+        <div class="table-responsive">
+          <table class="custom-spec-table">
+            <tbody id="ZXSpecTableBody">
+              <tr><th>Model Name  :      </th><td>Yukie ZX (60V Lithium-Ion) </td></tr>
+<tr><th>Motor Type :       </th><td>Waterproof High-Torque BLDC Hub Motor </td></tr>
+<tr><th>Battery Type :      </th><td>60V 30Ah Detachable Lithium-Ion (Smart BMS)</td></tr>
+<tr><th>Range per Charge : </th><td>80 – 90 km (Eco Mode)</td></tr>
+<tr><th>Charging Time  :   </th><td>4 – 5.5 Hours (Auto-Cut Micro Charger)</td></tr>
+<tr><th>Top Speed  :       </th><td>45 km/h (3-Speed Modes + Reverse Assist)</td></tr>
+<tr><th>Braking System :   </th><td> Front Disc Brake / Rear Drum Brake with E-ABS</td></tr>
+<tr><th>Suspension :       </th><td>Hydraulic Telescopic Front & Dual Spring Rear</td></tr>
+<tr><th>Tyre & Wheel Size :</th><td>90/100-10 Tubeless Tyres with Alloy Wheels</td></tr>
+<tr><th>Ground Clearance : </th><td>165 mm</td></tr>
+<tr><th>Loading Capacity : </th><td>180 kg</td></tr>
+<tr><th>Smart Features :   </th><td>Digital LED Console, Remote Keyless Lock, Anti-Theft Alarm, USB Port </td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Feature Highlights (#features) -->
+  <section id="features" class="py-5" style="border-top: 1px solid var(--border-dark); background: var(--panel-dark);">
+    <div class="container py-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <h6 class="text-uppercase fw-bold" style="color: var(--accent); letter-spacing: 2px;">Engineered Comfort</h6>
+        <h2 class="display-6 fw-bold mt-2">Why Riders Choose Yukie ZX</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-box"><i class="bi bi-battery-charging"></i></div>
+            <h5 class="fw-bold mb-2">Smart BMS Battery</h5>
+            <p class="small mb-0" style="color: var(--text-muted);">Detachable lithium-ion battery pack with intelligent thermal and overcharge protection for safe indoor charging.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-box"><i class="bi bi-shield-lock"></i></div>
+            <h5 class="fw-bold mb-2">Anti-Theft Security</h5>
+            <p class="small mb-0" style="color: var(--text-muted);">Central locking with remote key fob, wheel-lock alarm, and keyless start/stop convenience.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-box"><i class="bi bi-speedometer2"></i></div>
+            <h5 class="fw-bold mb-2">3-Speed Riding Modes</h5>
+            <p class="small mb-0" style="color: var(--text-muted);">Switch smoothly between Eco, City, and Sport modes plus an easy thumb-operated Reverse mode for tight parking.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-box"><i class="bi bi-brightness-high"></i></div>
+            <h5 class="fw-bold mb-2">All-LED Illumination</h5>
+            <p class="small mb-0" style="color: var(--text-muted);">High-intensity LED headlamp with signature DRLs and clear-lens indicators for superior night visibility.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <div class="brand-glow mb-3 d-flex"><a class="navbar-brand" href="#">
+          <img src="logo.png" alt="logo" width="50" height="45" class="logo">
+        </a>
+      <a class="navbar-brand align-items-center gap-2" href="#home">
+        <span class="brand-glow">Yukie</span>
+        <sub><span class="brand-glow" style="font-size:x-small;">Autersied Delare rajveer electronic</span></sub>
+      </a></div>
+          <p class="small" style="color: var(--text-muted); max-width: 320px;">
+            Delivering smart, zero-emission electric vehicles engineered for performance, comfort, and everyday convenience across India.
+          </p>
+        </div>
+        <div class="col-lg-4 col-6">
+          <h6 class="fw-bold mb-3 text-white">Quick Links</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="#overview">Product Overview</a></li>
+            <li><a href="#video-walkaround">Video Walkaround</a></li>
+            <li><a href="#specifications">Specifications Table</a></li>
+            <li><a href="#inquiry">Book Test Ride</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="fw-bold mb-3 text-white">Headquarters &amp; Support</h6>
+          <p class="small mb-2" style="color: var(--text-muted);"><i class="bi bi-geo-alt me-2" style="color: var(--accent);"></i> Salemgarh, Hisar, Haryana - 125052</p>
+          <p class="small mb-2" style="color: var(--text-muted);"><i class="bi bi-telephone me-2" style="color: var(--accent);"></i> +91 72780-35000</p>
+          <p class="small" style="color: var(--text-muted);"><i class="bi bi-envelope me-2" style="color: var(--accent);"></i> info@yukiemotors.com</p>
+        </div>
+      </div>
+      <hr class="my-4" style="border-color: var(--border-dark);">
+      <div class="d-flex flex-wrap justify-content-between align-items-center small" style="color: var(--text-muted);">
+        <div>&copy; 2026 Yukie Motors. All Rights Reserved.</div>
+        <div>Yukie ZX &bull; Product Specification Sheet</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Variant Specification Data for Yukie ZX
+    
+    function changeImage(src, btn) {
+      document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const img = document.getElementById('mainScooterImg');
+      const fallback = document.getElementById('imgFallback');
+      fallback.classList.add('d-none');
+      img.style.display = 'block';
+      img.src = src;
+    }
+
+    function selectColor(colorName, imgSrc, swatch) {
+      document.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+      swatch.classList.add('active');
+      document.getElementById('selectedColorLabel').innerText = `Color: ${colorName}`;
+      const img = document.getElementById('mainScooterImg');
+      const fallback = document.getElementById('imgFallback');
+      fallback.classList.add('d-none');
+      img.style.display = 'block';
+      img.src = imgSrc;
+    }
+
+   
+  </script>
+</body>
+</html>
